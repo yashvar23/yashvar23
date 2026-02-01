@@ -32,9 +32,14 @@
 ![Business Reporting](https://img.shields.io/badge/Reporting-orange?style=flat-square)
 
 ---
+# 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yashvar23&theme=github-light&hide_border=true"/>
+</p>
 
 
-
+---
 ## 📂 Projects
 - 📊 Tableau Sales Dashboard  
 - 📈 Power BI Business Insights  
